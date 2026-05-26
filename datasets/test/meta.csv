@@ -1,0 +1,2 @@
+id,surg_type,name,sex,age,ID,equipment,reportdate,norm
+<rel_dir_path>,colonoscopy,<name>,male,64.0,<patient_ID>,NJ2,2023-05-16,1

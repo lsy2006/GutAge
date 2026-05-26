@@ -1,0 +1,2 @@
+id,refpid,surg_type,norm,age,sex,studyTime
+<aaa/bbb/ccc/exam_ID>,<patient_ID>,colonoscopy,1,25,1,2022-11-15T08:31:00+08:00
